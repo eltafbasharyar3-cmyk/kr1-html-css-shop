@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Учебная форма заявки на электронику.">
   <title>Заявка — Импульс</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body id="top">
@@ -12,13 +13,13 @@
   <header class="site-header">
     <div class="container site-header__inner">
       <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true">↯</span> Импульс</a>
-      <nav class="site-nav" aria-label="Основное меню">
-        <ul class="site-nav__list">
-          <li><a class="site-nav__link" href="index.html">Главная</a></li>
-          <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
-          <li><a class="site-nav__link" href="product.html">Товары</a></li>
-          <li><a class="site-nav__link" href="order.html" aria-current="page">Заявка</a></li>
-          <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+      <nav class="site-nav navbar p-0" aria-label="Основное меню">
+        <ul class="site-nav__list nav">
+          <li><a class="site-nav__link nav-link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link nav-link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-nav__link nav-link" href="product.html">Товары</a></li>
+          <li><a class="site-nav__link nav-link" href="order.html" aria-current="page">Заявка</a></li>
+          <li><a class="site-nav__link nav-link" href="contacts.html">Контакты</a></li>
         </ul>
       </nav>
       <a class="site-header__action" href="order.html">Оставить заявку ↗</a>
@@ -40,19 +41,19 @@
       <form class="panel shop-form" id="order-form" action="order.html#order-result" method="get" aria-describedby="order-hint">
         <h2>Данные заявки</h2>
         <p id="order-hint">Поля со звёздочкой обязательны. Используйте только вымышленные данные: в учебном режиме они появятся в адресе страницы.</p>
-        <div class="shop-form__grid">
-          <div class="shop-form__field"><label for="order-name">Имя *</label><input id="order-name" name="name" type="text" required autocomplete="off" maxlength="80"></div>
-          <div class="shop-form__field"><label for="order-email">Электронная почта *</label><input id="order-email" name="email" type="email" required autocomplete="off" maxlength="120"></div>
-          <div class="shop-form__field"><label for="order-phone">Телефон *</label><input id="order-phone" name="phone" type="tel" required autocomplete="off" pattern="[+0-9][0-9\s+\-]{6,19}" placeholder="+7 000 000-00-00" aria-describedby="order-phone-hint"></div>
-          <div class="shop-form__field"><label for="order-topic">Товар *</label>
-            <select id="order-topic" name="topic" required><option value="">Выберите вариант</option><option>Orbit 14 Pro</option><option>Forma 15 Air</option><option>Pulse X1</option><option>Echo Studio</option><option>Wave Mini</option><option>Shift M2</option></select></div>
+        <div class="shop-form__grid row g-3">
+          <div class="shop-form__field col-12 col-sm-6"><label class="form-label mb-0" for="order-name">Имя *</label><input id="order-name" name="name" type="text" class="form-control" required autocomplete="off" maxlength="80"></div>
+          <div class="shop-form__field col-12 col-sm-6"><label class="form-label mb-0" for="order-email">Электронная почта *</label><input id="order-email" name="email" type="email" class="form-control" required autocomplete="off" maxlength="120"></div>
+          <div class="shop-form__field col-12 col-sm-6"><label class="form-label mb-0" for="order-phone">Телефон *</label><input id="order-phone" name="phone" type="tel" class="form-control" required autocomplete="off" pattern="[+0-9][0-9\s+\-]{6,19}" placeholder="+7 000 000-00-00" aria-describedby="order-phone-hint"></div>
+          <div class="shop-form__field col-12 col-sm-6"><label class="form-label mb-0" for="order-topic">Товар *</label>
+            <select class="form-select" id="order-topic" name="topic" required><option value="">Выберите вариант</option><option>Orbit 14 Pro</option><option>Forma 15 Air</option><option>Pulse X1</option><option>Echo Studio</option><option>Wave Mini</option><option>Shift M2</option></select></div>
         </div>
         <p class="shop-form__note" id="order-phone-hint">Телефон: от 7 до 20 символов, включая цифры и знаки форматирования.</p>
-        <div class="shop-form__field"><label for="order-comment">Комментарий</label>
-          <textarea id="order-comment" name="comment" rows="4" maxlength="500"></textarea></div>
+        <div class="shop-form__field"><label class="form-label mb-0" for="order-comment">Комментарий</label>
+          <textarea class="form-control" id="order-comment" name="comment" rows="4" maxlength="500"></textarea></div>
         <div class="shop-form__check"><input id="order-consent" type="checkbox" name="consent" value="yes" required>
-          <label for="order-consent">Согласен на обработку указанных учебных данных *</label></div>
-        <button class="button" type="submit">Проверить заявку ↗</button>
+          <label class="form-label mb-0" for="order-consent">Согласен на обработку указанных учебных данных *</label></div>
+        <button class="button btn btn-primary" type="submit">Проверить заявку ↗</button>
       </form>
       <aside class="panel">
         <h2>Перед оформлением</h2>

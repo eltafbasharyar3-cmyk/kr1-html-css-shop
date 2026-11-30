@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Контактная информация, обратная связь и ответы на вопросы.">
   <title>Контакты — Импульс</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body id="top">
@@ -12,13 +13,13 @@
   <header class="site-header">
     <div class="container site-header__inner">
       <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true">↯</span> Импульс</a>
-      <nav class="site-nav" aria-label="Основное меню">
-        <ul class="site-nav__list">
-          <li><a class="site-nav__link" href="index.html">Главная</a></li>
-          <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
-          <li><a class="site-nav__link" href="product.html">Товары</a></li>
-          <li><a class="site-nav__link" href="order.html">Заявка</a></li>
-          <li><a class="site-nav__link" href="contacts.html" aria-current="page">Контакты</a></li>
+      <nav class="site-nav navbar p-0" aria-label="Основное меню">
+        <ul class="site-nav__list nav">
+          <li><a class="site-nav__link nav-link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link nav-link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-nav__link nav-link" href="product.html">Товары</a></li>
+          <li><a class="site-nav__link nav-link" href="order.html">Заявка</a></li>
+          <li><a class="site-nav__link nav-link" href="contacts.html" aria-current="page">Контакты</a></li>
         </ul>
       </nav>
       <a class="site-header__action" href="order.html">Оставить заявку ↗</a>
@@ -41,19 +42,19 @@
       <form class="panel shop-form" id="feedback-form" action="contacts.html#feedback-result" method="get" aria-describedby="feedback-hint">
         <h2>Обратная связь</h2>
         <p id="feedback-hint">Поля со звёздочкой обязательны. Используйте только вымышленные данные: в учебном режиме они появятся в адресе страницы.</p>
-        <div class="shop-form__grid">
-          <div class="shop-form__field"><label for="feedback-name">Имя *</label><input id="feedback-name" name="name" type="text" required autocomplete="off" maxlength="80"></div>
-          <div class="shop-form__field"><label for="feedback-email">Электронная почта *</label><input id="feedback-email" name="email" type="email" required autocomplete="off" maxlength="120"></div>
-          <div class="shop-form__field"><label for="feedback-phone">Телефон *</label><input id="feedback-phone" name="phone" type="tel" required autocomplete="off" pattern="[+0-9][0-9\s+\-]{6,19}" placeholder="+7 000 000-00-00" aria-describedby="feedback-phone-hint"></div>
-          <div class="shop-form__field"><label for="feedback-topic">Тема *</label>
-            <select id="feedback-topic" name="topic" required><option value="">Выберите вариант</option><option>Помощь с выбором</option><option>Характеристики</option><option>Другой вопрос</option></select></div>
+        <div class="shop-form__grid row g-3">
+          <div class="shop-form__field col-12 col-sm-6"><label class="form-label mb-0" for="feedback-name">Имя *</label><input id="feedback-name" name="name" type="text" class="form-control" required autocomplete="off" maxlength="80"></div>
+          <div class="shop-form__field col-12 col-sm-6"><label class="form-label mb-0" for="feedback-email">Электронная почта *</label><input id="feedback-email" name="email" type="email" class="form-control" required autocomplete="off" maxlength="120"></div>
+          <div class="shop-form__field col-12 col-sm-6"><label class="form-label mb-0" for="feedback-phone">Телефон *</label><input id="feedback-phone" name="phone" type="tel" class="form-control" required autocomplete="off" pattern="[+0-9][0-9\s+\-]{6,19}" placeholder="+7 000 000-00-00" aria-describedby="feedback-phone-hint"></div>
+          <div class="shop-form__field col-12 col-sm-6"><label class="form-label mb-0" for="feedback-topic">Тема *</label>
+            <select class="form-select" id="feedback-topic" name="topic" required><option value="">Выберите вариант</option><option>Помощь с выбором</option><option>Характеристики</option><option>Другой вопрос</option></select></div>
         </div>
         <p class="shop-form__note" id="feedback-phone-hint">Телефон: от 7 до 20 символов, включая цифры и знаки форматирования.</p>
-        <div class="shop-form__field"><label for="feedback-comment">Комментарий</label>
-          <textarea id="feedback-comment" name="comment" rows="4" maxlength="500"></textarea></div>
+        <div class="shop-form__field"><label class="form-label mb-0" for="feedback-comment">Комментарий</label>
+          <textarea class="form-control" id="feedback-comment" name="comment" rows="4" maxlength="500"></textarea></div>
         <div class="shop-form__check"><input id="feedback-consent" type="checkbox" name="consent" value="yes" required>
-          <label for="feedback-consent">Согласен на обработку указанных учебных данных *</label></div>
-        <button class="button" type="submit">Проверить сообщение ↗</button>
+          <label class="form-label mb-0" for="feedback-consent">Согласен на обработку указанных учебных данных *</label></div>
+        <button class="button btn btn-primary" type="submit">Проверить сообщение ↗</button>
       </form>
         <aside class="panel">
           <h2>Сведения о магазине</h2>
